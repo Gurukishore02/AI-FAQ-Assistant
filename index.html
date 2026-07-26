@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGMCET - AI FAQ Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+
+        <!-- Header Section -->
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="college-logo">
+                    <div class="logo-placeholder">RGMCET</div>
+                </div>
+                <div class="header-text">
+                    <h1>RGMCET - AI FAQ Assistant</h1>
+                    <p class="subtitle">Rajeev Gandhi Memorial College of Engineering &amp; Technology</p>
+                    <p class="info-text">Ask me anything about admissions, courses, placements, campus life, and more!</p>
+                </div>
+            </div>
+            <div class="header-controls">
+                <button id="voiceToggle" class="voice-toggle" title="Toggle voice output">
+                    <span class="voice-icon">🔊</span>
+                    <span class="voice-status">Voice On</span>
+                </button>
+                <button id="clearChat" class="clear-btn" title="Clear chat history">
+                    <span>🗑️</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Chat Messages Area -->
+        <div class="chat-messages" id="chatMessages">
+            <!-- Welcome message will be added by JavaScript -->
+        </div>
+
+        <!-- Voice Status Indicator -->
+        <div class="voice-status-indicator" id="voiceStatus" style="display: none;">
+            <span class="pulse"></span>
+            <span id="voiceStatusText">Listening...</span>
+        </div>
+
+        <!-- Voice Input Help Info -->
+        <div class="voice-help-info" id="voiceHelpInfo" style="display: none;">
+            <div class="help-content">
+                <span class="help-icon">ℹ️</span>
+                <span class="help-text">Click the microphone and speak your question. Works best in Chrome, Edge, or Safari.</span>
+            </div>
+        </div>
+
+        <!-- Quick Suggestion Chips -->
+        <div class="quick-suggestions" id="quickSuggestions">
+            <button class="chip" data-question="What courses are offered?">📚 Courses</button>
+            <button class="chip" data-question="How do I apply for admission?">📝 Admissions</button>
+            <button class="chip" data-question="Where is the college located?">📍 Location</button>
+            <button class="chip" data-question="What are the placement opportunities?">💼 Placements</button>
+            <button class="chip" data-question="Tell me about campus facilities">🏛️ Facilities</button>
+            <button class="chip" data-question="What is the fee structure?">💰 Fee Structure</button>
+        </div>
+
+        <!-- Input Section -->
+        <div class="chat-input-container">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    id="userInput" 
+                    class="chat-input" 
+                    placeholder="Type your question or click the microphone..."
+                    autocomplete="off"
+                />
+                <button id="micButton" class="mic-button" title="Voice input - Click to speak">
+                    <span class="mic-icon">🎤</span>
+                </button>
+                <button id="sendButton" class="send-button" title="Send message">
+                    <span class="send-icon">➤</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>
